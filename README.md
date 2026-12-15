@@ -116,7 +116,7 @@ Through this project, I strengthened my practical skills in:
 
 - `Veronica_Wanjiku_Task2_Retail_Analysis.ipynb` – Main analysis notebook.
 
-Project Context
+### Project Context
 
 This project was completed as an educational retail analytics case study using the Mega Supermart dataset provided through RDAMP.
 
