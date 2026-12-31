@@ -83,6 +83,9 @@ The project was completed as part of the Retail Data Analytics and Management Pr
 ### Dashboard
 
 The project includes an interactive dashboard with visualisations covering:
+Live Interactive Dashboard
+
+"View the Mega Supermart Sales and Staffing Dashboard" (https://sunny-pithivier-172e93.netlify.app/)
 
 - Monthly net sales and gross profit.
 - Net sales by store.
