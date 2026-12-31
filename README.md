@@ -112,9 +112,13 @@ Through this project, I strengthened my practical skills in:
 - Data visualisation and dashboard development.
 - Translating analytical findings into management recommendations.
 
-### Repository Contents
+## Repository Contents
 
-- `Veronica_Wanjiku_Task2_Retail_Analysis.ipynb` – Main analysis notebook.
+- `Veronica_Wanjiku_Task2_Retail_Analysis.ipynb` – Main analysis notebook containing data cleaning, SQL queries, exploratory analysis and findings.
+
+- `Veronica_Wanjiku_Retail_Dashboard.html` – Interactive dashboard presenting retail sales, staffing efficiency and operational performance.
+
+- `index.html` – Entry point for the GitHub Pages dashboard.
 
 ### Project Context
 
